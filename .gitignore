@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+.vscode/
+.DS_Store
+*.log
+data/real_events.csv
